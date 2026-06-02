@@ -1,0 +1,37 @@
+name: mssql_dynamic_join
+description: >-
+  Automatic SQL JOIN engine for Dart/Flutter. Define relationships once, and it discovers JOIN paths, generates parameterized SQL, and executes queries automatically.
+
+version: 1.0.0
+homepage: https://github.com/Brah-Timo/mssql_dynamic_join
+repository: https://github.com/Brah-Timo/mssql_dynamic_join
+issue_tracker: https://github.com/Brah-Timo/mssql_dynamic_join/issues
+documentation: https://github.com/Brah-Timo/mssql_dynamic_join/wiki
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  collection: ^1.18.0
+  meta: ^1.9.0
+
+# mssql_connection is a peer dependency — users add it themselves
+# because the exact package varies by target platform:
+#   - Android/iOS/Windows: mssql_connection ^2.0.0
+#   - Pure Dart / desktop:  mssql_io ^1.0.0
+# The engine's connection layer is abstracted behind MssqlDriverAdapter
+# so both are supported without changing any engine code.
+
+dev_dependencies:
+  build_runner: ^2.4.0
+  lints: ^3.0.0
+  mockito: ^5.4.4
+  test: ^1.24.0
+
+topics:
+  - database
+  - sql
+  - mssql
+  - query-builder
+  - orm
+
